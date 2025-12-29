@@ -67,12 +67,3 @@ README.md
 \- Analyzed salary vs performance trends
 
 \- Improved workforce planning insights
-
-
-
-\## 👤 Author
-
-\*\*Suresh Thalluri\*\*
-
-
-
